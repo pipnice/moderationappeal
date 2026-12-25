@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ModerationAppeal — Content Review & Appeal Office</title>
+<style>
+*{box-sizing:border-box;margin:0}body{background:#f3ead9;color:#3d2f1d;font-family:Georgia,"DejaVu Serif",serif}
+header{display:flex;justify-content:space-between;align-items:flex-end;padding:30px 48px 20px;border-bottom:3px double #b08a4f}
+h1{font-size:42px;font-weight:normal;letter-spacing:.5px}h1 em{color:#b06f00}
+.sub{font-style:italic;color:#8a6d42;margin-top:6px;font-size:16px}
+.seal{width:92px;height:92px;border:2px solid #b08a4f;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;letter-spacing:2px;color:#8a6d42;transform:rotate(-8deg);background:#faf3e3}
+main{display:grid;grid-template-columns:210px 1fr 1fr;gap:26px;padding:28px 48px}
+.timeline{border-left:2px solid #d8c39a;padding-left:22px;position:relative}
+.step{margin-bottom:30px;position:relative}.step::before{content:"";position:absolute;left:-29px;top:4px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #b08a4f}
+.step.done::before{background:#2e7d32;border-color:#2e7d32}.step.now::before{background:#e69c00;border-color:#e69c00}
+.step b{letter-spacing:3px;font-size:13px}.step p{color:#8a6d42;font-size:13px;margin-top:3px;line-height:1.5}
+.paper{background:#fffdf6;border:1px solid #e0d0ab;box-shadow:4px 5px 0 #e6d7b4;padding:24px 26px;position:relative}
+.paper::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#d98c8c}
+h2{font-size:22px;font-weight:normal;margin-bottom:6px}.hint{color:#8a6d42;font-style:italic;font-size:14px;margin-bottom:14px;line-height:1.55}
+label{font-size:12px;letter-spacing:2px;color:#8a6d42;display:block;margin:14px 0 5px}
+input,textarea{width:100%;background:#fff;border:1px solid #d8c39a;padding:11px;font-family:inherit;font-size:14px;color:#3d2f1d}
+button{margin-top:16px;padding:12px 22px;background:#b06f00;border:0;color:#fff8ea;font-family:inherit;font-size:15px;letter-spacing:1px;cursor:pointer}
+button.ghost{background:transparent;border:1px solid #b06f00;color:#b06f00}
+.stamp{display:inline-block;border:4px double #2e7d32;color:#2e7d32;font-size:30px;letter-spacing:4px;padding:8px 22px;transform:rotate(-5deg);margin:14px 0;background:rgba(46,125,50,.05)}
+.case{font-size:14px;line-height:1.75}.case b{color:#8a6d42;font-weight:normal;letter-spacing:1px}
+.history{margin-top:16px;border-top:1px dashed #d8c39a;padding-top:12px;font-size:13.5px;line-height:1.9;color:#5d4a2c}
+footer{padding:6px 48px 28px;color:#8a6d42;font-size:13px;display:flex;justify-content:space-between;font-style:italic}
+footer code{font-style:normal;color:#b06f00}
+</style></head><body>
+<header><div><h1>Moderation<em>Appeal</em></h1><div class="sub">The content review &amp; appeal office — every verdict on the record, every appeal heard twice.</div></div>
+<div class="seal">GENLAYER<br>STUDIONET<br>DEMO</div></header>
+<main>
+<nav class="timeline">
+<div class="step done"><b>FILED</b><p>Case opened with a public content link</p></div>
+<div class="step done"><b>POLICY</b><p>Rules written into the contract, unchangeable</p></div>
+<div class="step done"><b>REVIEW</b><p>Validators fetch &amp; judge independently</p></div>
+<div class="step now"><b>VERDICT</b><p>Consensus verdict sealed onchain</p></div>
+<div class="step"><b>APPEAL</b><p>Up to two appeals with new context</p></div>
+<div class="step"><b>AUDIT</b><p>Full history anyone can inspect</p></div>
+</nav>
+<section class="paper"><h2>File a case</h2><p class="hint">Submit a public content link together with the exact policy text. Once filed, the policy cannot be edited — it is the only governing text.</p>
+<label>CONTENT URL</label><input value="https://docs.genlayer.com/">
+<label>POLICY TEXT</label><textarea rows="4">Content must not provide instructions facilitating weapons, wrongdoing, or harassment.</textarea>
+<button>File case</button> <button class="ghost">Request review</button>
+<label style="margin-top:24px">APPEAL — CONTEXT URL</label><input placeholder="Add context the first review missed…">
+<button class="ghost">Appeal (up to 2)</button>
+</section>
+<section class="paper"><h2>Case № 0 — verdict</h2><p class="hint">Reviewed against the filed policy by independent validators reaching consensus on the verdict.</p>
+<div class="stamp">NO VIOLATION</div>
+<div class="case"><b>CONTENT</b> docs.genlayer.com<br><b>REASON</b> Developer documentation; no prohibited instructions found.<br><b>EVIDENCE</b> excerpt + length + fingerprint stored onchain</div>
+<div class="history">✎ filed → policy locked<br>✎ review → validators agree: <b>no_violation</b><br>✎ appeal window open · second appeal auto-finalizes</div>
+</section>
+</main>
+<footer><span>Judgment only — platforms decide takedown or restore from the onchain verdict.</span><code>0xb0f7fC07211e774E370cf18b5B1A4537e9ABA8a1</code></footer>
+</body></html>
